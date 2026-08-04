@@ -21,4 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "DaggerProject"
 include(":app")
- 
+include(":core")
+include(":feature:home")
